@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="34" viewBox="0 0 145 34">
+  <title>Хабр Карьера</title>
+  <rect x=".5" y=".5" width="144" height="33" rx="7" fill="#101e42" stroke="#344574"/>
+  <g transform="translate(11 7)" color="#7cf4cb"><path fill="currentColor" d="M3 2h4v6h6V2h4v16h-4v-6H7v6H3z"/></g>
+  <text x="39" y="22" fill="#f3f8ff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Хабр Карьера</text>
+</svg>

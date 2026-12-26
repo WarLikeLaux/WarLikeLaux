@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="34" viewBox="0 0 169 34">
+  <title>Все репозитории</title>
+  <rect x=".5" y=".5" width="168" height="33" rx="7" fill="#101e42" stroke="#344574"/>
+  <g transform="translate(11 7)" color="#c7afff"><path fill="none" stroke="currentColor" stroke-width="2" d="M17 18V2H5L3 4v12l2 2h3m-5-2 2-2h12M7 5v6"/><path fill="currentColor" d="M10 15h4v5l-2-2-2 2Z"/></g>
+  <text x="39" y="22" fill="#f3f8ff" font-family="Arial, sans-serif" font-weight="bold" font-size="14">Все репозитории</text>
+</svg>

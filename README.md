@@ -1,40 +1,50 @@
-# 👋 Евгений Федотов
+<img src="assets/aurora.webp" width="100%" alt="Евгений Федотов, PHP Backend Developer">
 
-<div align="center">
+<p align="center">
+  <a href="https://t.me/teagamesen"><img src="assets/telegram.svg" alt="Telegram"></a>
+  <a href="https://career.habr.com/warlikelaux"><img src="assets/habr.svg" alt="Хабр Карьера"></a>
+  <a href="https://github.com/WarLikeLaux?tab=repositories"><img src="assets/repos.svg" alt="Все репозитории"></a>
+</p>
 
-![Backend PHP Developer](https://img.shields.io/badge/Backend-PHP_Developer-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Age](https://img.shields.io/badge/27_лет-FF6B6B?style=for-the-badge) ![IT Experience](https://img.shields.io/badge/9%2B_лет_в_IT-4FC08D?style=for-the-badge) ![Dev Experience](https://img.shields.io/badge/5%2B_лет_в_разработке-009688?style=for-the-badge) [![Telegram](https://img.shields.io/badge/-Написать_в_Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/teagamesen)
+В IT с **2018 года**, коммерческой разработкой занимаюсь с **2020-го**. Начинал в техподдержке, параллельно администрировал серверы, а затем в той же компании перешёл в разработку.
 
-</div>
+Пишу бэкенд на **PHP, Yii2 и Laravel**. Разрабатывал интернет-магазины для бизнеса и частных клиентов, а также PIM-систему. Сейчас в [Телетайпе](https://teletype.app/) развиваю публичный API и интеграции с мессенджерами и CRM.
 
-> **PHP-разработчик** с фокусом на бэкенде, но и с фронтендом на ты (jQuery, TypeScript, Vue). Разрабатываю и поддерживаю CRM/PIM-системы и B2B/B2C интернет-магазины на Yii2 и Laravel. Оптимизирую производительность: базы данных, кэш, очереди, поиск. Покрываю код тестами (юнит, функциональные, e2e), а для критически важной бизнес-логики применяю мутационное тестирование. Бэкграунд в техподдержке и системном администрировании помогает вести продукт по всему циклу: от схемы БД до CI/CD.
+Особое внимание уделяю архитектуре приложений, производительности и автоматизированному тестированию. С помощью AI-агентов разбираю инциденты, а для параллельной работы над задачами разработал [Pitbox](https://github.com/WarLikeLaux/pitbox).
 
-## 🚀 Ключевой пет-проект (showcase)
+## <img src="assets/merge.svg" width="23" align="absmiddle" alt=""> Open Source
 
-<div align="center">
+### [Yii2 Framework](https://github.com/yiisoft/yii2)
 
-### [📚 yii2-book-catalog](https://github.com/WarLikeLaux/yii2-book-catalog)
+В основной репозиторий Yii2 приняли **[29 моих PR](https://github.com/yiisoft/yii2/pulls?q=is%3Apr+is%3Amerged+author%3AWarLikeLaux)**. Исправил [загрузку связанных записей в ActiveRecord](https://github.com/yiisoft/yii2/pull/20893) и [обработку подзапросов с `findBySql()`](https://github.com/yiisoft/yii2/pull/20902), добавил [тесты для AssetManager](https://github.com/yiisoft/yii2/pull/20789) и [дополнил русскую документацию](https://github.com/yiisoft/yii2/pull/20769).
 
-![Stars](https://img.shields.io/github/stars/WarLikeLaux/yii2-book-catalog?style=for-the-badge&logo=github&color=3178C6) ![PHP](https://img.shields.io/badge/-PHP_8.5-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Yii2](https://img.shields.io/badge/-Yii_2-FD8C00?style=for-the-badge&logo=yii&logoColor=white) ![MultiDB](https://img.shields.io/badge/-MultiDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![HTMX](https://img.shields.io/badge/-HTMX-1D4ED8?style=for-the-badge)
+### [Teletype App](https://github.com/Teletype-App)
 
-</div>
+- **[VK PHP SDK](https://github.com/Teletype-App/vk-php-sdk)**. Обновил форк официального SDK, исправил ошибки в OAuth и устранил проблемы совместимости с PHP 8.
+- **[Teletype MCP Server](https://github.com/Teletype-App/teletype-mcp-server)**. Доработал и подготовил к публикации MCP-сервер на TypeScript для работы AI-агентов с публичным API Телетайпа.
 
-> **Реализация принципов Clean Architecture на фреймворке Yii 2**
-> 
-> Применены: **DDD**, **CQS**, **HTMX**, работа с несколькими БД и асинхронный поиск. Обеспечено **100% покрытие тестами** (Code Coverage) и **100% MSI** (Infection Mutation Score).
+## <img src="assets/projects.svg" width="23" align="absmiddle" alt=""> Личные проекты
 
-<div align="center">
+| Проект | Описание |
+| :--- | :--- |
+| **[Yii2 Book Catalog](https://github.com/WarLikeLaux/yii2-book-catalog)** | Пример чистой архитектуры на PHP 8.5 и Yii2 с DDD, CQS и доменными событиями. В проекте больше 1000 тестов, а их качество я проверяю с помощью Infection. |
+| **[Yii2 SaaS Sandbox](https://github.com/WarLikeLaux/yii2-saas-sandbox)** | Стенд для проверки отказоустойчивости приложений на Yii2. На примерах с PostgreSQL, RabbitMQ и Redis показываю, как работают Transactional Outbox, Circuit Breaker и Rate Limiting. |
+| **[HAPI](https://github.com/WarLikeLaux/hapi)** | Развиваю свой форк платформы для управления AI-агентами. Добавил координацию нескольких агентов и возможность проводить ревью кода с телефона. |
+| **[Pitbox](https://github.com/WarLikeLaux/pitbox)** | Написал CLI и MCP-сервер для параллельной работы над одним проектом. Pitbox выделяет каждому агенту отдельный Git worktree и возвращает его в пул после слияния изменений. |
+| **[Phew](https://github.com/WarLikeLaux/phew)** | Написал на Rust форматтер для шаблонов, в которых HTML соседствует с PHP и виджетами Yii2. Реализовал собственный лексер и парсер, который строит AST. |
 
-![Code Coverage](https://img.shields.io/badge/Code_Coverage-100%25-brightgreen?style=for-the-badge) ![Architecture](https://img.shields.io/badge/Architecture-Clean_Architecture-blue?style=for-the-badge) ![Pattern](https://img.shields.io/badge/Pattern-DDD%20%7C%20CQS-purple?style=for-the-badge)
+## <img src="assets/stack.svg" width="23" align="absmiddle" alt=""> Технологический стек
 
-</div>
-
-## 🛠 Технологический стек
-
-| Категория | Технологии |
-|-----------|------------|
-| **Backend** | ![PHP](https://img.shields.io/badge/-PHP_8-777BB4?style=flat-square&logo=php&logoColor=white) ![Yii2](https://img.shields.io/badge/-Yii_2-FD8C00?style=flat-square&logo=yii&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
-| **Базы данных и очереди** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) |
-| **Frontend** | ![jQuery](https://img.shields.io/badge/-jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![Vue.js](https://img.shields.io/badge/-Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![HTMX](https://img.shields.io/badge/-HTMX-1D4ED8?style=flat-square) |
-| **CSS** | ![Bootstrap](https://img.shields.io/badge/-Bootstrap_4/5-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **Инфраструктура** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitLab](https://img.shields.io/badge/-GitLab_CI/CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white) |
-| **AI-инструменты** | ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/-Codex-000000?style=flat-square&logo=gnometerminal&logoColor=white) ![Google AI Studio](https://img.shields.io/badge/-Google_AI_Studio-4285F4?style=flat-square&logo=googlegemini&logoColor=white) |
+<table>
+  <tr><th align="left" width="180">Направление</th><th align="left" width="700">Технологии</th></tr>
+  <tr><td><strong>Backend</strong></td><td><code>PHP 8</code> <code>Yii2</code> <code>Laravel</code> <code>Python</code> <code>TypeScript</code> <code>Node.js</code> <code>Rust</code></td></tr>
+  <tr><td><strong>Базы данных и поиск</strong></td><td><code>PostgreSQL</code> <code>MySQL</code> <code>Elasticsearch</code> <code>Sphinx</code></td></tr>
+  <tr><td><strong>Кэш и очереди</strong></td><td><code>Redis</code> <code>RabbitMQ</code></td></tr>
+  <tr><td><strong>API и интеграции</strong></td><td><code>REST API</code> <code>WebSocket</code> <code>Webhooks</code> <code>MCP</code></td></tr>
+  <tr><td><strong>Frontend</strong></td><td><code>Vue 3</code> <code>JavaScript</code> <code>TypeScript</code> <code>jQuery</code> <code>HTMX</code></td></tr>
+  <tr><td><strong>Тестирование</strong></td><td><code>PHPUnit</code> <code>Codeception</code> <code>Infection</code></td></tr>
+  <tr><td><strong>Качество кода</strong></td><td><code>PHPStan</code> <code>Psalm</code> <code>Mago</code> <code>Rector</code> <code>PHP_CodeSniffer</code></td></tr>
+  <tr><td><strong>Инфраструктура</strong></td><td><code>Linux</code> <code>Nginx</code> <code>Docker</code> <code>GitLab CI/CD</code> <code>S3</code></td></tr>
+  <tr><td><strong>Мониторинг</strong></td><td><code>Prometheus</code> <code>Grafana</code> <code>StatsD</code> <code>Zabbix</code> <code>Kibana</code></td></tr>
+  <tr><td><strong>AI-инструменты</strong></td><td><code>Codex</code> <code>Claude Code</code> <code>Cursor</code> <code>Google AI Studio</code></td></tr>
+</table>
