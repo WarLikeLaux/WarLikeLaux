@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="64" viewBox="0 0 254 64">
+<title>Хабр Карьера</title>
+<style>.small{display:none}@media(max-width:182.88px){.normal{display:none}.small{display:inline}}</style>
+<rect width="254" height="64" fill="#0b1331"/>
+<path d="M0 .5H254" stroke="#314377"/>
+<path d="M1 18V46" stroke="#364776"/>
+<g class="normal"><g transform="translate(47 22)" color="#7cf4cb"><path fill="currentColor" d="M3 2h4v6h6V2h4v16h-4v-6H7v6H3z"/></g>
+<text x="76" y="38" fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="17">Хабр Карьера</text></g>
+<text class="small" x="50%" y="43" fill="#ecf1ff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="29">Хабр Карьера</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="64" viewBox="0 0 245 64">
+<title>Telegram</title>
+<style>.small{display:none}@media(max-width:176.4px){.normal{display:none}.small{display:inline}}</style>
+<rect width="245" height="64" fill="#0b1331"/>
+<path d="M0 .5H245" stroke="#314377"/>
+
+<g class="normal"><g transform="translate(64 22)" color="#66e9f1"><path fill="currentColor" d="M1 9 20 1 17 19 10 14 7 17 7 12 16 5 5 11Z"/></g>
+<text x="93" y="38" fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="17">Telegram</text></g>
+<text class="small" x="50%" y="43" fill="#ecf1ff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="29">Telegram</text>
+</svg>

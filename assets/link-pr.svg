@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="347" height="64" viewBox="0 0 347 64">
+<title>29 принятых PR в Yii2</title>
+<style>.small{display:none}@media(max-width:249.84px){.normal{display:none}.small{display:inline}}</style>
+<rect width="347" height="64" fill="#0b1331"/>
+<path d="M0 .5H347" stroke="#314377"/>
+<path d="M1 18V46" stroke="#364776"/>
+<g class="normal"><g transform="translate(48 22)" color="#c7afff"><g stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round"><circle cx="4" cy="4" r="2"/><circle cx="4" cy="16" r="2"/><circle cx="16" cy="16" r="2"/><path d="M4 6v8M16 14V7q0-3-3-3H9m3-3-3 3 3 3"/></g></g>
+<text x="77" y="38" fill="#f3f8ff" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="17">29 принятых PR в Yii2</text></g>
+<text class="small" x="50%" y="43" fill="#ecf1ff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" font-size="29">29 PR в Yii2</text>
+</svg>
